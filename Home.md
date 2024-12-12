@@ -1,4 +1,4 @@
-Here is a simple flow chart:
+簡単なフローチャートはこちら:
 
 ```mermaid
 graph TD;
